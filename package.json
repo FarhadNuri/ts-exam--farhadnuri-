@@ -1,0 +1,17 @@
+{
+  "name": "ts-exam",
+  "version": "1.0.0",
+  "description": "TypeScript fundamentals exam: add the correct types to the files in src/.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "test": "vitest run --typecheck.only --reporter=default --reporter=json --outputFile.json=results.json",
+    "score": "node scripts/score.mjs"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  },
+  "license": "UNLICENSED"
+}
